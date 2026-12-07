@@ -1,0 +1,15 @@
+[project]
+name = "arch-docs-rag-agent"
+version = "0.1.0"
+description = "Learning project: RAG + agent over public architecture documentation (arc42), with evals and guardrails."
+readme = "README.md"
+authors = [
+    { name = "Toni Mira" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "anthropic>=2.18.0",
+    "pymongo>=4.20.2",
+    "python-dotenv>=1.2.4",
+    "voyageai>=0.6.1",
+]
